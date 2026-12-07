@@ -1,0 +1,6 @@
+{
+  "name": "qemu64_baremetal",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  // The Ashling SDK's qemu-system-riscv* needs libpixman, which the base image doesn't have
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libpixman-1-0"
+}
